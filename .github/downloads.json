@@ -1,12 +1,12 @@
 {
-  "total": 94,
-  "macos": 45,
+  "total": 95,
+  "macos": 46,
   "windows": 49,
   "versions": {
     "0.6.2": {
-      "macos": 5,
+      "macos": 6,
       "windows": 4,
-      "total": 9
+      "total": 10
     },
     "0.6.1": {
       "macos": 12,
